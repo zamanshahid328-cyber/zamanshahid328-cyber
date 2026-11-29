@@ -1,70 +1,111 @@
-# Hi, I'm Shahid Zaman 👋
 
-### 🚀 Aspiring AWS DevOps Engineer | Cloud Computing Enthusiast
+<div align="center">
 
-🎓 BCS Software Engineering Student  
-☁️ AWS Cloud Computing  
-🐧 Linux Administration  
-💻 Learning DevOps & Automation
+# 👋 Hey, I'm Shahid Zaman!
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Aspiring+AWS+DevOps+Engineer;Cloud+Computing+Enthusiast;Linux+%26+Bash+Learner;Building+My+Future+in+Cloud+%F0%9F%9A%80" />
+
+<img src="https://capsule-render.vercel.app/api?type=wave&color=gradient&height=120&section=header"/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-zamanshahid328--cyber-black?style=for-the-badge&logo=github)](https://github.com/zamanshahid328-cyber)
+
+![Profile Views](https://komarev.com/ghpvc/?username=zamanshahid328-cyber&color=blueviolet&style=for-the-badge)
+
+</div>
 
 ---
 
-## 👨‍💻 About Me
+## 🚀 About Me
 
 - 🎓 BCS Software Engineering Student
-- ☁️ Learning AWS Cloud Computing
-- 🐧 Practicing Linux Administration
-- 🔧 Currently learning Bash Scripting
-- 🚀 Interested in AWS DevOps Engineering
-- 🎯 Goal: Become a Professional DevOps Engineer
+- ☁️ AWS Cloud Computing Enthusiast
+- 🐧 Linux Administration Learner
+- 💻 Learning Bash Scripting & DevOps
+- 🔥 Interested in Cloud Automation and CI/CD
+- 🎯 Goal: Become a Professional AWS DevOps Engineer
 
-## 🛠️ Skills & Technologies
+---
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash_Scripting-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+## 🛠️ Tech Stack
 
-## ☁️ AWS Services
+<p align="center">
 
-- EC2
+<img src="https://skillicons.dev/icons?i=aws,linux,ubuntu,bash,git,github,docker,jenkins,html,css,dart" />
+
+</p>
+
+---
+
+## ☁️ AWS Cloud Skills
+
+- Amazon EC2
 - IAM
 - S3
 - VPC
 - Security Groups
-- Load Balancer
+- Load Balancing
 - Auto Scaling
 - CloudFront
-- AWS CLI (Learning)
+
+---
 
 ## 📚 Currently Learning
 
-- Advanced Linux
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=bash,docker,jenkins,kubernetes,terraform,python" />
+
+</p>
+
+- Advanced Linux Administration
 - Bash Scripting
-- Docker
-- Jenkins
+- AWS CLI
+- Docker & Jenkins
 - Kubernetes
 - Terraform
 - CI/CD Pipelines
 
-## 📊 GitHub Stats
+---
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
+## 📊 GitHub Statistics
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
+<div align="center">
 
-## 🎯 My Goal
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=zamanshahid328-cyber&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-To become a skilled AWS DevOps Engineer by building real-world cloud projects and continuously improving my technical skills.
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zamanshahid328-cyber&layout=compact&theme=tokyonight&hide_border=true"/>
 
-## 🤝 Connect With Me
+<img width="70%" src="https://streak-stats.demolab.com?user=zamanshahid328-cyber&theme=tokyonight&hide_border=true"/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
+</div>
 
 ---
 
-⭐ **Learning Every Day | Building Every Day | Growing Every Day**
+## 🎯 My 2027 Goals
+
+- 🚀 Build real-world AWS projects
+- 🐧 Improve Linux skills
+- ⚙️ Master Bash Scripting
+- 🐳 Learn Docker and Kubernetes
+- 🔄 Master CI/CD pipelines
+- ☁️ Become an AWS DevOps Engineer
+
+---
+
+## 🤝 Connect With Me
+
+<p align="center">
+
+<a href="https://github.com/zamanshahid328-cyber">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</p>
+
+<div align="center">
+
+### 💡 "Learn. Build. Automate. Repeat." 🚀
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
+
+</div>
